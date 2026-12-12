@@ -50,6 +50,14 @@ Prüfe kurz, ob hilfreiche Zusatzwerkzeuge vorhanden sind, und frage vor Nutzung
 
 Für Live-Schreibtests, externe Aktionen, Deployments, Backups oder Sub-Agenten immer auf Freigabe warten. Dokumentiere gefundene, erlaubte und nicht genutzte Zusatzwerkzeuge kurz im Protokoll.
 
+## Optionale Audioprüfung mit Earshot
+
+Wenn Ton für den beauftragten Play-Test relevant ist, prüfe, ob Earshot beziehungsweise die Skills `earshot` oder `real-sound` in der aktuellen Umgebung verfügbar sind. Die Verbindung ist optional: Fehlt das Werkzeug, fahre mit den verfügbaren manuellen oder technischen Prüfungen fort; installiere nichts automatisch. Beachte die oben genannten Regeln für Zusatzwerkzeuge.
+
+Prüfe bei Bedarf geeignete, lokal vorliegende Testaufnahmen auf hörbare Signale, Pegel, Stille, zeitliche Auffälligkeiten oder die Passung von Musik und Effekten zum Spielgeschehen. Verwende nur vorhandene, für den Test freigegebene Aufnahmen; prüfe vor einer Aufnahme Einwilligung und Datenschutz. Verarbeite Aufnahmen lokal und lade sie nicht ohne ausdrückliche Freigabe an externe Dienste hoch. Keine Downloads, kostenpflichtigen Dienste oder neuen Abhängigkeiten ohne entsprechende Freigabe.
+
+Dokumentiere Werkzeug, Testdatei beziehungsweise Szenario, Prüfverfahren und Grenzen im lokalen Testprotokoll. Trenne tatsächlich beobachtete Befunde von Modellvermutungen; ein Analysewert bestätigt weder Tonqualität noch Verständlichkeit oder Altersgerechtigkeit. Eine menschliche Hörprobe und gegebenenfalls Geräte- und Kindertests bleiben eigenständige Prüfungen. Bei fehlender Audioaufnahme oder nicht verfügbarem Werkzeug den Punkt als nicht geprüft kennzeichnen.
+
 ## Ordner anlegen
 
 Bevorzuge das Script:
