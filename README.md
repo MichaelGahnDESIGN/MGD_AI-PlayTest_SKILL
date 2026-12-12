@@ -99,6 +99,10 @@ Dann legt der Agent einen lokalen Play-Test-Ordner an und protokolliert alles do
 
 Vor dem Test prüft der Skill außerdem, ob passende Zusatzwerkzeuge vorhanden sind, zum Beispiel Superpowers-Skills, Playwright/Browser-Tools, Caveman-Skills, Sub-Agent-/Multi-Agent-Funktionen, DEV-/Deploy-Skills oder MCP-Server. Der Agent soll sie nicht einfach still nutzen, sondern kurz fragen, welche davon erlaubt sind.
 
+## Optionale Audioprüfung
+
+Für Spiele und Apps mit Ton kann der Play-Test optional das separat verfügbare Werkzeug [Earshot](https://github.com/Leonxlnx/earshot) nutzen, um lokale Testaufnahmen etwa auf Stille, Pegel oder zeitliche Auffälligkeiten zu untersuchen. Es wird nicht automatisch installiert und ist keine Voraussetzung. Aufnahmen und Ergebnisse bleiben lokal; externe Uploads benötigen ausdrückliche Freigabe. Technische Analysen ergänzen eine menschliche Hörprobe und ersetzen keine Geräte- oder Kindertests.
+
 ## Ordnerstruktur
 
 Standardmäßig entsteht im Projekt ein Ordner `PLAYTEST/`.
