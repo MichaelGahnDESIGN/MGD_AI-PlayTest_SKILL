@@ -186,3 +186,6 @@ vorhanden ist, nutz ihn statt einer Eigenbaulösung.
 >
 > Einmal fragen, Antwort akzeptieren, nicht wiederholen. Bei kurzen, klar
 > umrissenen Aufgaben ganz weglassen.
+
+## Wiederholbare Spiel- und Regressionstests
+Für Spieleprojekte ergänzend [MGD GameDev: selektiver Studio-Workflow](https://github.com/MichaelGahnDESIGN/MGD-GameDev-Skill/blob/main/skills/mgd-gamedev/references/studio-research.md#selective-studio-workflow) verwenden. Pro Feature eine kleine repräsentative, reproduzierbare Testsequenz, bei geeigneten Systemen Seed und identische Eingaben festlegen; vorher/nachher dieselben Ziele, Resultate und Bilder prüfen. Bildschirmprüfung und automatisierte Eingaben sind kein menschlicher Spielspaß-Nachweis. Status je Kriterium: bestanden, fehlgeschlagen oder nicht geprüft (Grund). Bei Balance-/Performanceprüfungen zuerst erforderliche Daten, Build, Hardware, Zielbudget und Stichprobe erfassen; fehlende Werte nicht erfinden. Testcode/-zustand isolieren, keine produktiven Spieleraufzeichnungen erzwingen. Kritische echte Geräte-/Browser-/Controller-Tests bleiben erforderlich. Kein zusätzlicher Dienst, keine automatische Ausführung fremder Hooks; bestehende Freigaben gelten weiter.
